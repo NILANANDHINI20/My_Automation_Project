@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="methods" name="Failed suite [Google Test]">
+  <test thread-count="4" parallel="methods" name="Parallel Execution(failed)">
+    <classes>
+      <class name="com.TestNG.Demos.D02_TestOnlineshopApps">
+        <methods>
+          <include name="testkissanconnect"/>
+        </methods>
+      </class> <!-- com.TestNG.Demos.D02_TestOnlineshopApps -->
+    </classes>
+  </test> <!-- Parallel Execution(failed) -->
+</suite> <!-- Failed suite [Google Test] -->

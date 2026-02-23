@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Google Tests">
+	<test name = "Skip Single Test">
+		<classes>
+			<class name ="com.TestNGDemos.D05GoogleAssignment">
+				<methods>
+					<exclude name = "clickOnImages"></exclude>
+					<!--  Will Skip single test case -->
+				</methods>
+			</class>
+		</classes>
+	</test>
+</suite>

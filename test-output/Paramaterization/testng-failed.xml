@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Paramaterization]">
+  <test thread-count="5" name="Parameters passing to TestNG(failed)">
+    <parameter name="Username" value="student"/>
+    <parameter name="Password" value="Password123"/>
+    <classes>
+      <class name="com.TestNG.Demos.D13_Parametrization">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="login"/>
+        </methods>
+      </class> <!-- com.TestNG.Demos.D13_Parametrization -->
+    </classes>
+  </test> <!-- Parameters passing to TestNG(failed) -->
+</suite> <!-- Failed suite [Paramaterization] -->
